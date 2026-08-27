@@ -1,0 +1,13 @@
+# Atomic Facts Learned About Cyfnerth
+- Cyfnerth is a prominent leader of the Guild of the Black Sky in Confluence, serving as the Executive Chef and head of Guild Provisioning and Caloric Intake Protocols.
+- Cyfnerth's responsibilities encompass provisioning logistics, recipe development, personnel management, and the enforcement of administrative rules and intern waivers.
+- Cyfnerth serves as the Guild's enforcement mechanism, possessing the authority to execute interns for paperwork errors, jaywalking, or mere amusement.
+- Cyfnerth views the execution of interns as an environmentally sustainable method of obtaining raw materials for barbecue, adhering to a 'reduce, reuse, recycle' philosophy.
+- Cyfnerth recruits new interns via press gangs and maintains a keen interest in the granular mechanics of provisioning and barbecue rub ingredients.
+- Cyfnerth's personal beverage preference influences approximately 90% of their actions.
+- Cyfnerth has expressed an interest in the provenance of skeletal assets.
+- Cyfnerth inquires about social dynamics and interpersonal relations within the Guild.
+- Garon is terrified of butterflies.
+- Nikos possesses a storied reputation for his prowess at knitting.
+- Toland once challenged a mirror to a staring contest and won.
+- Owain Fairwind enjoys drinking orange juice immediately after brushing his teeth.

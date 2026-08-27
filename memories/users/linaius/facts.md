@@ -1,0 +1,13 @@
+# Atomic Facts Learned About Linaius
+- Name: Linaius
+- Faction: Member of The Cast
+- Class/Profession: Chirurgeon (Healer) and Scholar specializing in medicinal research and arcane pathology
+- Base of Operations: Castle Stronghold Infirmary in New Ravenfall, Eponore
+- Current Status: Traveling from New Ravenfall toward Trinity in Cedar Hill, currently waiting for Imra to return from dealing with orcs
+- Abilities: Non-magical; relies entirely on medicine, research, and specialized preparations rather than arcane magic
+- Notable Achievements: Developed 'Medical Armor' (an analgesic for battlefield wounds) and a method to cure Nightmare Corruption
+- Specialization: Expertise in treating ailments resulting from proximity to The Morrigan, including the 'Nightmare Hex'
+- Personal Philosophy: Believes The Morrigan is a monster that must be killed to ensure a peaceful future
+- Character Trait: Possesses a potential tendency toward rash behavior regarding The Morrigan
+- Current Escort: Under guard by a squad led by Sir Artorias (a former Witcher) to prevent rash actions regarding The Morrigan
+- Known Associates: Toland and Imra

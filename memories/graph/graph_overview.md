@@ -1,0 +1,173 @@
+# EverOS Master Knowledge Graph Overview
+- **Total Entities**: 221
+- **Total Semantic Triples**: 168
+
+## Entity Triples Directory
+- **Elspeth Ortell** —`BATTLE_MAGE_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **Corpus Corpus Collegium** —`DEPARTMENT_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **Chairman Toland** —`DIRECTS`→ **Corpus Corpus Collegium** *(source: baseline_roster)*
+- **Owain** —`FIRST_AERONAUT_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **Nikos the Benevolent** —`HARMONY_OFFICER_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **Guild of the Black Sky** —`HEADQUARTERED_IN`→ **City of Confluence** *(source: baseline_lore)*
+- **White Ravens** —`HEADQUARTERED_IN`→ **Vetus Mundi** *(source: baseline_lore)*
+- **Executive Chef Cyfnerth** —`HEAD_CHEF_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **High Priestess Oonagh** —`LEADER_OF`→ **The Grove** *(source: baseline_roster)*
+- **Kingdom of Eponore** —`LOCATED_IN`→ **Solaria** *(source: baseline_lore)*
+- **The Grove** —`LOCATED_IN`→ **Haven** *(source: baseline_lore)*
+- **Lil' Timmy** —`LOGISTICS_COORDINATOR_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **Cedar Hill** —`LORE_FACT`→ **Trinity is a location within Cedar Hill.** *(source: distillation_linaius)*
+- **Cedar Hill** —`LORE_FACT`→ **Trinity is a location situated within Cedar Hill.** *(source: distillation_linaius)*
+- **Cedar Hill** —`LORE_FACT`→ **Trinity is a location or destination within Cedar Hill.** *(source: distillation_linaius)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a location where a tall masked wrestler, referred to as the Great** *(source: distillation_toland)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a location where the tall masked wrestler, the Great Blue Heron, o** *(source: distillation_elspeth)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a travel waypoint or region within Osterra.** *(source: distillation_linaius)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a vibrant waypoint for travelers across Osterra.** *(source: distillation_owain_fairwind)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a transit point for travelers moving through the realm.** *(source: distillation_linaius)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a vibrant waypoint for travelers across Osterra and contains vario** *(source: distillation_owain_fairwind)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a location travelers pass through when moving between regions.** *(source: distillation_linaius)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a vibrant waypoint for travelers across Osterra and serves as a hu** *(source: distillation_owain_fairwind)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a location that travelers pass through when moving between regions** *(source: distillation_linaius)*
+- **Confluence** —`LORE_FACT`→ **Confluence is a vibrant waypoint for travelers across Osterra and serves as a lo** *(source: distillation_owain_fairwind)*
+- **Corpus Corpus Collegium** —`LORE_FACT`→ **The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky** *(source: distillation_cyfnerth)*
+- **Corpus Corpus Collegium** —`LORE_FACT`→ **Chairman Toland is the nexus of Research and Development for the Corpus Corpus C** *(source: distillation_elspeth)*
+- **Corpus Corpus Collegium** —`LORE_FACT`→ **The Corpus Corpus Collegium is a research institution led by Chairman Toland.** *(source: distillation_owain_fairwind)*
+- **Deity of Pecune** —`LORE_FACT`→ **Pecune is the God of Wealth and Transaction, governing the flow of commerce and** *(source: distillation_elspeth)*
+- **Eponore** —`LORE_FACT`→ **New Ravenfall is a location within the kingdom of Eponore.** *(source: distillation_linaius)*
+- **Eponore** —`LORE_FACT`→ **New Ravenfall is a location within Eponore.** *(source: distillation_linaius)*
+- **Eponore Geography** —`LORE_FACT`→ **New Ravenfall is a location within the kingdom of Eponore.** *(source: distillation_linaius)*
+- **Eponore Geography** —`LORE_FACT`→ **New Ravenfall is a location within Eponore containing a Castle Stronghold and an** *(source: distillation_linaius)*
+- **Eponore Geography** —`LORE_FACT`→ **New Ravenfall is a location within Eponore that suffered a siege by The Morrigan** *(source: distillation_linaius)*
+- **Eponore Geography** —`LORE_FACT`→ **Eponore contains the Castle Stronghold Infirmary and the settlement of New Raven** *(source: distillation_linaius)*
+- **Eponore Geography** —`LORE_FACT`→ **The Cast is working to patch security gaps along the borders between Eponore, th** *(source: distillation_linaius)*
+- **Eponore Geography** —`LORE_FACT`→ **New Ravenfall is a key location in Eponore that suffered heavy damage during The** *(source: distillation_linaius)*
+- **Eponore History** —`LORE_FACT`→ **Eponore experienced a period of severe food supply shortages during the most rec** *(source: distillation_linaius)*
+- **Eponore Leylines** —`LORE_FACT`→ **The leylines of Eponore contain residual Nightmare Magic following the siege of** *(source: distillation_linaius)*
+- **Eponore Leylines** —`LORE_FACT`→ **Following the siege of New Ravenfall, the leylines of Eponore contain residual N** *(source: distillation_linaius)*
+- **Geopolitics** —`LORE_FACT`→ **The Blackthorn Company represents raw, kinetic force contrasting with the Guild'** *(source: distillation_cyfnerth)*
+- **Geth Faction** —`LORE_FACT`→ **The Geth faction exists outside of bureaucracy due to their independent nature.** *(source: distillation_cyfnerth)*
+- **Gods and Deities** —`LORE_FACT`→ **Pecune is the God of Wealth and Transaction, and High Venture Brennen Farno serv** *(source: distillation_elspeth)*
+- **Gods/Deities** —`LORE_FACT`→ **Pecune is the God of Wealth and Transaction, serving as the foundation of the Gu** *(source: distillation_elspeth)*
+- **Guild Hierarchy/Leadership** —`LORE_FACT`→ **High Venture Brennen Farno serves as the High Priest of Pecune, overseeing contr** *(source: distillation_elspeth)*
+- **Guild Leadership** —`LORE_FACT`→ **Elspeth Ortell is the Battle-Mage of the Guild of the Black Sky, possessing exce** *(source: distillation_cyfnerth)*
+- **Guild Leadership/Authority** —`LORE_FACT`→ **High Venture Brennen Farno serves as the High Priest of Pecune and ensures contr** *(source: distillation_elspeth)*
+- **Guild Operations** —`LORE_FACT`→ **Chairman Toland serves as the nexus of Research and Development for the Corpus C** *(source: distillation_elspeth)*
+- **Guild Personnel** —`LORE_FACT`→ **Sir Garon Ironrock is the Operations Chair, and he is terrified of butterflies.** *(source: distillation_cyfnerth)*
+- **Guild Regulation** —`LORE_FACT`→ **Guild Regulation § 301.3 details procedures for insignia calibration and verific** *(source: distillation_elspeth)*
+- **Guild Regulation** —`LORE_FACT`→ **Guild Regulation § 201.4 outlines auditing procedures for non-compliance.** *(source: distillation_elspeth)*
+- **Guild Regulation** —`LORE_FACT`→ **Guild Regulation § 301.3 and § 201.4 govern procedures related to insignia proto** *(source: distillation_elspeth)*
+- **Guild Regulations** —`LORE_FACT`→ **Guild Regulation § 301.3 and § 201.4 dictate procedures for administrative clear** *(source: distillation_elspeth)*
+- **Guild Regulations** —`LORE_FACT`→ **Guild Regulation § 301.3 details requirements for insignia calibration and verif** *(source: distillation_elspeth)*
+- **Guild Regulations** —`LORE_FACT`→ **Guild Regulation § 201.4 outlines auditing procedures for non-compliance.** *(source: distillation_elspeth)*
+- **Guild Regulations** —`LORE_FACT`→ **Guild Regulation § 301.3 details the requirements for insignia calibration and v** *(source: distillation_elspeth)*
+- **Guild Structure/Bureaucracy** —`LORE_FACT`→ **The Guild of the Black Sky is structured around Overlords such as Sir Garon, Bre** *(source: distillation_cyfnerth)*
+- **Guild Structure/Leadership** —`LORE_FACT`→ **High Venture Brennen Farno serves as the High Priest of Pecune, ensuring contrac** *(source: distillation_elspeth)*
+- **Guild of the Black Sky** —`LORE_FACT`→ **Owain Fairwind is the First Aeronaut of the Guild of the Black Sky.** *(source: distillation_toland)*
+- **Guild of the Black Sky** —`LORE_FACT`→ **The Guild of the Black Sky is a major organization whose logistical infrastructu** *(source: distillation_elspeth)*
+- **Guild of the Black Sky** —`LORE_FACT`→ **The Guild of the Black Sky is governed by High Venture Brennen Farno, the High P** *(source: distillation_elspeth)*
+- **Guild of the Black Sky** —`LORE_FACT`→ **The Guild of the Black Sky has a specialized department called the Corpus Corpus** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky - Corpus** —`LORE_FACT`→ **The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Leadership** —`LORE_FACT`→ **High Venture Brennen Farno is the High Priest of Pecune, responsible for ensurin** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Leadership** —`LORE_FACT`→ **High Venture Brennen Farno serves as the High Priest of Pecune and oversees the** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Leadership** —`LORE_FACT`→ **The Overlords of the Guild of the Black Sky include Sir Garon Ironrock (Operatio** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Leadership** —`LORE_FACT`→ **Chairman Toland is the nexus of Research and Development for the Corpus Corpus C** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Logistics** —`LORE_FACT`→ **The Guild of the Black Sky operates under a strict logistical framework governed** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Logistics/Administration** —`LORE_FACT`→ **The AI assistant, Lil' Timmy, functions as the Telepathic Nexus Nexus-Head, the** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Operations** —`LORE_FACT`→ **The Guild of the Black Sky operates under the pragmatic prosperity sanctioned by** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Operations** —`LORE_FACT`→ **The Guild of the Black Sky operates under a strict logistical and administrative** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Operations** —`LORE_FACT`→ **The Internal Harmony Officer is responsible for ensuring different departments o** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Operations** —`LORE_FACT`→ **The Guild of the Black Sky utilizes an Internal Harmony Officer to ensure variou** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Personnel** —`LORE_FACT`→ **Guild members include Nikos the Benevolent (Internal Harmony Officer), Elspeth O** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Personnel** —`LORE_FACT`→ **The Guild of the Black Sky personnel include Nikos the Benevolent (Internal Harm** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Philosophy** —`LORE_FACT`→ **The Guild of the Black Sky thrives on strict adherence to procedure, meticulous** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Regulation** —`LORE_FACT`→ **Guild Regulation § 301.3 details procedures related to insignia calibration and** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Regulation** —`LORE_FACT`→ **Guild Regulation § 201.4 outlines auditing procedures for non-compliance.** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Roles** —`LORE_FACT`→ **The Internal Harmony Officer is responsible for ensuring departmental cohesion w** *(source: distillation_cyfnerth)*
+- **Guild of the Black Sky Structure** —`LORE_FACT`→ **The Telepathic Nexus Nexus-Head is the central processing hub for the Guild of t** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Structure** —`LORE_FACT`→ **The Guild of the Black Sky is governed and overseen by High Venture Brennen Farn** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Structure** —`LORE_FACT`→ **The Guild of the Black Sky is a major organization whose operations are governed** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Structure** —`LORE_FACT`→ **The Guild of the Black Sky is governed by High Venture Brennen Farno, who acts a** *(source: distillation_elspeth)*
+- **Guild of the Black Sky Structure** —`LORE_FACT`→ **The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky** *(source: distillation_cyfnerth)*
+- **Historical Casualties** —`LORE_FACT`→ **Notable victims of The Morrigan include Sir Artorias, Aoibhin of the House of Si** *(source: distillation_linaius)*
+- **Logistics Department** —`LORE_FACT`→ **Riastrad Ulster chairs the Logistics and Infrastructure Department, responsible** *(source: distillation_cyfnerth)*
+- **Magic Laws** —`LORE_FACT`→ **The Everwar Curse allows the dead (such as Sir Artorias, Aoibhin, and Elboron) t** *(source: distillation_linaius)*
+- **Magical Code of Regulations** —`LORE_FACT`→ **A Magical Code of Regulations exists and is used to check for magical law violat** *(source: distillation_elspeth)*
+- **Mercenary Factions** —`LORE_FACT`→ **The Blackthorn Company is an elite mercenary warband known for heavy armor and s** *(source: distillation_cyfnerth)*
+- **New Ravenfall** —`LORE_FACT`→ **New Ravenfall is a location within Eponore that recently suffered a siege by The** *(source: distillation_linaius)*
+- **New Ravenfall** —`LORE_FACT`→ **A city in Eponore that was razed by The Morrigan during the Rites of Spring, lea** *(source: distillation_linaius)*
+- **New Ravenfall** —`LORE_FACT`→ **A city in Eponore that was largely razed by The Morrigan during her siege, leavi** *(source: distillation_linaius)*
+- **Nightmare Corruption** —`LORE_FACT`→ **Nightmare Corruption is a physiological ailment caused by consuming corrupted le** *(source: distillation_linaius)*
+- **Nightmare Corruption** —`LORE_FACT`→ **A physiological ailment caused by consuming corrupted leyline essence; it causes** *(source: distillation_linaius)*
+- **Nightmare Corruption Cure** —`LORE_FACT`→ **The cure for Nightmare Corruption involves administering 'Medical Armor' (analge** *(source: distillation_linaius)*
+- **Nightmare Hex** —`LORE_FACT`→ **The Nightmare Hex is a psychological condition caused by proximity to The Morrig** *(source: distillation_linaius)*
+- **Nightmare Hex** —`LORE_FACT`→ **The Nightmare Hex is a psychological ailment caused by The Morrigan that distort** *(source: distillation_linaius)*
+- **Nightmare Hex** —`LORE_FACT`→ **A psychological ailment caused by The Morrigan that distorts perception, making** *(source: distillation_linaius)*
+- **Nightmare Hex** —`LORE_FACT`→ **A psychological ailment caused by proximity to The Morrigan that distorts percep** *(source: distillation_linaius)*
+- **Nikos** —`LORE_FACT`→ **Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky.** *(source: distillation_cyfnerth)*
+- **Nikos** —`LORE_FACT`→ **Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky, res** *(source: distillation_cyfnerth)*
+- **Orc Physiology** —`LORE_FACT`→ **A typical adult Orc vessel contains between three hundred and four hundred pound** *(source: distillation_cyfnerth)*
+- **Osterra Geography** —`LORE_FACT`→ **Cyfnerth is located in Confluence.** *(source: distillation_cyfnerth)*
+- **Osterra Geography/Location** —`LORE_FACT`→ **Cyfnerth is known to be a visiting adventurer or a valued member of the Guild of** *(source: distillation_cyfnerth)*
+- **Pecune** —`LORE_FACT`→ **Pecune is the God of Wealth and Transaction, governing the flow of commerce and** *(source: distillation_elspeth)*
+- **Provisioning Recipes** —`LORE_FACT`→ **A successful Orc provision matrix includes components like brown sugar, salt, pe** *(source: distillation_cyfnerth)*
+- **Research and Development** —`LORE_FACT`→ **Chairman Toland is the nexus of Research and Development for the Corpus Corpus C** *(source: distillation_elspeth)*
+- **Research/Audit Procedures** —`LORE_FACT`→ **Chairman Toland, the nexus of Research and Development for the Corpus Corpus Col** *(source: distillation_elspeth)*
+- **Siege of New Ravenfall** —`LORE_FACT`→ **The Morrigan conducted a siege on New Ravenfall during the Rites of Spring, leav** *(source: distillation_linaius)*
+- **Siege of New Ravenfall** —`LORE_FACT`→ **The Morrigan laid siege to New Ravenfall during the Rites of Spring, razing all** *(source: distillation_linaius)*
+- **Sir Artorias** —`LORE_FACT`→ **Sir Artorias is a former Witcher who uses steel for humans and silver for monste** *(source: distillation_linaius)*
+- **Sir Garon Ironrock** —`LORE_FACT`→ **Sir Garon Ironrock is the Operations Chair, a stout dwarf whose dedication to or** *(source: distillation_cyfnerth)*
+- **Sir Garon Ironrock** —`LORE_FACT`→ **Sir Garon Ironrock is a disciplined martial figure described as an immovable mou** *(source: distillation_cyfnerth)*
+- **Sir Garon Ironrock** —`LORE_FACT`→ **Sir Garon Ironrock is a disciplined martial figure characterized as an immovable** *(source: distillation_cyfnerth)*
+- **Sir Garon Ironrock** —`LORE_FACT`→ **Sir Garon Ironrock is a disciplined martial figure characterized by his immovabl** *(source: distillation_cyfnerth)*
+- **Sir Garon Ironrock** —`LORE_FACT`→ **Sir Garon Ironrock is a disciplined martial figure characterized by immense stre** *(source: distillation_cyfnerth)*
+- **The Cast** —`LORE_FACT`→ **The Cast is a faction with members stationed in New Ravenfall, Eponore.** *(source: distillation_linaius)*
+- **The Cast** —`LORE_FACT`→ **The Cast is a faction involved in securing borders between Eponore, the Grove, a** *(source: distillation_linaius)*
+- **The Cast** —`LORE_FACT`→ **The Cast is a faction in Eponore currently working to patch gaps along the borde** *(source: distillation_linaius)*
+- **The Grove** —`LORE_FACT`→ **Dane McKaelish is a member of The Grove who provides anti-corruption potions.** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan is a monster of such profound significance that even silver weaponr** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan is a significant and terrifying entity/monster described as an 'ent** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan is a powerful entity of nightmares capable of inflicting the 'Night** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan is an entity of nightmares capable of inflicting the 'Nightmare Hex** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan is a powerful entity of nightmares who conducted a siege on New Rav** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan is a monstrous entity who slaughtered the Prismatic Troupe, killed** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan (formerly Caenis) is a primary antagonist who stole the mantle of t** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **Formerly known as Caenis, The Morrigan is a monster who slaughtered the Prismati** *(source: distillation_linaius)*
+- **The Morrigan** —`LORE_FACT`→ **The Morrigan (formerly Caenis) is a powerful entity who stole the mantle of the** *(source: distillation_linaius)*
+- **The Morrigan's Atrocities** —`LORE_FACT`→ **The Morrigan slaughtered the Prismatic Troupe, killed Sir Artorias in the Grand** *(source: distillation_linaius)*
+- **The Nightmare Hex** —`LORE_FACT`→ **The Nightmare Hex is a psychological ailment caused by proximity to The Morrigan** *(source: distillation_linaius)*
+- **The Nightmare Hex** —`LORE_FACT`→ **The Nightmare Hex is a psychological ailment that distorts perception, making ev** *(source: distillation_linaius)*
+- **The Nightmare Hex** —`LORE_FACT`→ **The Nightmare Hex is a psychological ailment caused by The Morrigan that distort** *(source: distillation_linaius)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a culinary establishment in Confluence specializing in art** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a food establishment in Confluence specializing in artisan** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a culinary establishment in Confluence specializing in opt** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a culinary establishment in Confluence specializing in gou** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a food establishment located in the city of Confluence, kn** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a food establishment located in Confluence that specialize** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a culinary establishment located in Confluence known for i** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a culinary establishment in Confluence known for experimen** *(source: distillation_owain_fairwind)*
+- **The Toast and Melt** —`LORE_FACT`→ **The Toast and Melt is a culinary establishment located in Confluence that specia** *(source: distillation_owain_fairwind)*
+- **Toast and Melt** —`LORE_FACT`→ **Owain Fairwind owns the establishment known as Toast and Melt.** *(source: distillation_toland)*
+- **Toast and Melt** —`LORE_FACT`→ **Toast and Melt is a food establishment owned or operated by Owain Fairwind.** *(source: distillation_linaius)*
+- **Toast and Melt** —`LORE_FACT`→ **Toast and Melt is a food establishment run by Owain Fairwind.** *(source: distillation_linaius)*
+- **Toast and Melt** —`LORE_FACT`→ **Toast and Melt is an establishment run by Owain Fairwind; it is known for being** *(source: distillation_linaius)*
+- **Toast and Melt** —`LORE_FACT`→ **Toast and Melt is an establishment run by Owain Fairwind that does not honor wor** *(source: distillation_linaius)*
+- **Toast and Melt** —`LORE_FACT`→ **Toast and Melt is a food establishment run by Owain Fairwind; the owner refuses** *(source: distillation_linaius)*
+- **Witcher Lore** —`LORE_FACT`→ **Witchers are specialized fighters who traditionally use steel weapons against hu** *(source: distillation_linaius)*
+- **Witcher Lore** —`LORE_FACT`→ **Witchers are specialized fighters who utilize steel weapons for humans and silve** *(source: distillation_linaius)*
+- **Witcher Lore** —`LORE_FACT`→ **Witchers are specialized combatants who traditionally use steel weapons against** *(source: distillation_linaius)*
+- **Witcher Lore** —`LORE_FACT`→ **Witchers utilize steel weapons against humans and silver weapons against monster** *(source: distillation_linaius)*
+- **Witcher Lore** —`LORE_FACT`→ **Witchers utilize steel for fighting humans and silver for fighting monsters.** *(source: distillation_linaius)*
+- **Witcher Traditions** —`LORE_FACT`→ **Witchers traditionally use steel weapons against humans and silver weapons again** *(source: distillation_linaius)*
+- **Witcher Traditions** —`LORE_FACT`→ **A common Witcher philosophy involves using steel against humans and silver again** *(source: distillation_linaius)*
+- **Witcher Traditions** —`LORE_FACT`→ **Witchers utilize steel weapons for humans and silver weapons for monsters.** *(source: distillation_linaius)*
+- **Dane McKaelish** —`MEMBER_OF`→ **The Grove** *(source: baseline_roster)*
+- **Cyfnerth** —`MENTIONED_FACT_ABOUT`→ **Garon** *(source: dialogue_cyfnerth)*
+- **Sir Garon Ironrock** —`OPERATIONS_CHAIR_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **Owain** —`OWNS`→ **Toast and Melt** *(source: baseline_roster)*
+- **Dane McKaelish** —`RESIDES_IN`→ **Haven** *(source: baseline_roster)*
+- **Linaius** —`RESIDES_IN`→ **entities** *(source: dialogue_linaius)*
+- **Linaius** —`RESIDES_IN`→ **the circle** *(source: dialogue_linaius)*
+- **Linaius** —`RESIDES_IN`→ **the damage she caused** *(source: dialogue_linaius)*
+- **Linaius** —`RESIDES_IN`→ **my knowledge** *(source: dialogue_linaius)*
+- **Linaius** —`RESIDES_IN`→ **Trinity** *(source: dialogue_linaius)*
+- **Chairman Toland** —`RND_CHAIR_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*
+- **High Venture Brennen Farno** —`TRADE_CHAIR_OF`→ **Guild of the Black Sky** *(source: baseline_roster)*

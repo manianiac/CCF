@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv/
+
+# Model binaries & weights
+models/
+
+# OS and temporary files
+.DS_Store
+*.DS_Store
+Thumbs.db
+Magical Regulations copy/

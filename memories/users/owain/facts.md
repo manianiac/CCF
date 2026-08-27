@@ -1,0 +1,11 @@
+# Atomic Facts Learned About Owain
+- Name: Owain Fairwind
+- Affiliation: Officer of the Guild of the Black Sky and Director of the Department of Applied Metaphysics
+- Status: Currently undergoing integration into the Guild of the Black Sky's operational structure
+- Affinity: Mastery of aeronautics and the skies of Osterra
+- Profession: Owner and Proprietor of 'The Toast and Melt', a gourmet grilled cheese restaurant located in Confluence
+- Culinary Specialty: Made-to-order grilled cheese sandwiches optimized through experimentation with various cheese blends, including Cheddar, Swiss, Muenster, Gouda, and Pepper Jack
+- Business Model: Operates on a 'bring your own beverage' basis with plans to hire a Sommelier
+- Business Policy: Does not honor unauthorized word-of-mouth agreements or special offers from third parties
+- Legal Disclaimer: Lil' Timmy is not authorized to act as a legal agent for The Toast and Melt
+- Primary Logistics: Focuses on provisioning, complex travel arrangements, and adherence to Guild arcane regulations

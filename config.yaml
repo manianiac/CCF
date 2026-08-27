@@ -1,0 +1,45 @@
+# ==============================================================================
+# System & Pipeline Configuration
+# ==============================================================================
+
+audio:
+  sample_rate: 16000
+  channels: 1
+  input_device: null          # null for default system mic/Bluetooth speaker
+  output_device: null         # null for default system speaker/Bluetooth speaker
+  vad_aggressiveness: 2       # 0 (least aggressive) to 3 (most aggressive)
+  silence_timeout_sec: 1.2    # Seconds of silence after speech before triggering STT
+  max_speech_duration_sec: 30 # Maximum utterance length
+
+wakeword:
+  enabled: true
+  model_name: "hey_jarvis"    # "hey_jarvis", "alexa", "hey_mycroft", or custom path
+  threshold: 0.5              # Detection probability threshold (0.0 to 1.0)
+  cooldown_sec: 1.0           # Debounce between triggers
+
+stt:
+  model_size: "base.en"       # "tiny.en", "base.en", "small.en", "medium.en"
+  model_dir: "./models/stt"
+  compute_type: "int8"        # "int8", "float16", "float32" (int8 runs fast on CPU/Metal)
+  device: "cpu"
+
+tts:
+  model_dir: "./models/tts"
+  default_voice: "en_US-lessac-medium"
+  use_cuda: false
+
+llm:
+  model_path: "./models/llm/google_gemma-4-26B-A4B-it-Q4_K_M.gguf"
+  n_ctx: 8192                 # 8k context window optimized for 26B MoE on Unified Memory
+  n_gpu_layers: -1            # -1 offloads 100% of layers to Apple Silicon Metal GPU
+  n_batch: 512                # High throughput prompt batching on Metal
+  n_ubatch: 256               # Micro-batching for low latency
+  temperature: 0.7
+  top_p: 0.9
+  max_tokens: 1536            # Generous token budget for detailed faction rosters & complete lore lists
+
+memory:
+  store_dir: "./memories"
+  top_k_recall: 6             # Retrieve top 6 most relevant setting, roster, and regulation memories
+  auto_consolidate: true      # Automatically extract facts and episodes after conversation
+  periodic_consolidation_minutes: 360 # Periodically check for new episodes every 6 hours and consolidate all data

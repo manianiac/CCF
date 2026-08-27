@@ -1,0 +1,2508 @@
+{
+  "entities": {
+    "Guild of the Black Sky": {
+      "name": "Guild of the Black Sky",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "City of Confluence": {
+      "name": "City of Confluence",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Grove": {
+      "name": "The Grove",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Haven": {
+      "name": "Haven",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Kingdom of Eponore": {
+      "name": "Kingdom of Eponore",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Solaria": {
+      "name": "Solaria",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "White Ravens": {
+      "name": "White Ravens",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Vetus Mundi": {
+      "name": "Vetus Mundi",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Garon Ironrock": {
+      "name": "Sir Garon Ironrock",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "High Venture Brennen Farno": {
+      "name": "High Venture Brennen Farno",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Chairman Toland": {
+      "name": "Chairman Toland",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Corpus Corpus Collegium": {
+      "name": "Corpus Corpus Collegium",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Executive Chef Cyfnerth": {
+      "name": "Executive Chef Cyfnerth",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nikos the Benevolent": {
+      "name": "Nikos the Benevolent",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Lil' Timmy": {
+      "name": "Lil' Timmy",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Elspeth Ortell": {
+      "name": "Elspeth Ortell",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Owain Fairwind": {
+      "name": "Owain Fairwind",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Toast and Melt": {
+      "name": "Toast and Melt",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Dane McKaelish": {
+      "name": "Dane McKaelish",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "High Priestess Oonagh": {
+      "name": "High Priestess Oonagh",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Owain Fairwind is the First Aeronaut of the Guild of the Black Sky.": {
+      "name": "Owain Fairwind is the First Aeronaut of the Guild of the Black Sky.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Owain Fairwind owns the establishment known as Toast and Melt.": {
+      "name": "Owain Fairwind owns the establishment known as Toast and Melt.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence": {
+      "name": "Confluence",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a location where a tall masked wrestler, referred to as the Great": {
+      "name": "Confluence is a location where a tall masked wrestler, referred to as the Great",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a location where the tall masked wrestler, the Great Blue Heron, o": {
+      "name": "Confluence is a location where the tall masked wrestler, the Great Blue Heron, o",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky is a major organization whose logistical infrastructu": {
+      "name": "The Guild of the Black Sky is a major organization whose logistical infrastructu",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Structure/Leadership": {
+      "name": "Guild Structure/Leadership",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "High Venture Brennen Farno serves as the High Priest of Pecune, ensuring contrac": {
+      "name": "High Venture Brennen Farno serves as the High Priest of Pecune, ensuring contrac",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky is governed by High Venture Brennen Farno, the High P": {
+      "name": "The Guild of the Black Sky is governed by High Venture Brennen Farno, the High P",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Pecune": {
+      "name": "Pecune",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Pecune is the God of Wealth and Transaction, governing the flow of commerce and": {
+      "name": "Pecune is the God of Wealth and Transaction, governing the flow of commerce and",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Orc Physiology": {
+      "name": "Orc Physiology",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A typical adult Orc vessel contains between three hundred and four hundred pound": {
+      "name": "A typical adult Orc vessel contains between three hundred and four hundred pound",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Provisioning Recipes": {
+      "name": "Provisioning Recipes",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A successful Orc provision matrix includes components like brown sugar, salt, pe": {
+      "name": "A successful Orc provision matrix includes components like brown sugar, salt, pe",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Leadership": {
+      "name": "Guild Leadership",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Elspeth Ortell is the Battle-Mage of the Guild of the Black Sky, possessing exce": {
+      "name": "Elspeth Ortell is the Battle-Mage of the Guild of the Black Sky, possessing exce",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Structure/Bureaucracy": {
+      "name": "Guild Structure/Bureaucracy",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky is structured around Overlords such as Sir Garon, Bre": {
+      "name": "The Guild of the Black Sky is structured around Overlords such as Sir Garon, Bre",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Logistics Department": {
+      "name": "Logistics Department",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Riastrad Ulster chairs the Logistics and Infrastructure Department, responsible": {
+      "name": "Riastrad Ulster chairs the Logistics and Infrastructure Department, responsible",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Mercenary Factions": {
+      "name": "Mercenary Factions",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Blackthorn Company is an elite mercenary warband known for heavy armor and s": {
+      "name": "The Blackthorn Company is an elite mercenary warband known for heavy armor and s",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Geopolitics": {
+      "name": "Geopolitics",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Blackthorn Company represents raw, kinetic force contrasting with the Guild'": {
+      "name": "The Blackthorn Company represents raw, kinetic force contrasting with the Guild'",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Magical Code of Regulations": {
+      "name": "Magical Code of Regulations",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A Magical Code of Regulations exists and is used to check for magical law violat": {
+      "name": "A Magical Code of Regulations exists and is used to check for magical law violat",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Structure": {
+      "name": "Guild of the Black Sky Structure",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Telepathic Nexus Nexus-Head is the central processing hub for the Guild of t": {
+      "name": "The Telepathic Nexus Nexus-Head is the central processing hub for the Guild of t",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Leadership": {
+      "name": "Guild of the Black Sky Leadership",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "High Venture Brennen Farno is the High Priest of Pecune, responsible for ensurin": {
+      "name": "High Venture Brennen Farno is the High Priest of Pecune, responsible for ensurin",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Deity of Pecune": {
+      "name": "Deity of Pecune",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Philosophy": {
+      "name": "Guild of the Black Sky Philosophy",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky thrives on strict adherence to procedure, meticulous": {
+      "name": "The Guild of the Black Sky thrives on strict adherence to procedure, meticulous",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Geth Faction": {
+      "name": "Geth Faction",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Geth faction exists outside of bureaucracy due to their independent nature.": {
+      "name": "The Geth faction exists outside of bureaucracy due to their independent nature.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky is governed and overseen by High Venture Brennen Farn": {
+      "name": "The Guild of the Black Sky is governed and overseen by High Venture Brennen Farn",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Logistics/Administration": {
+      "name": "Guild of the Black Sky Logistics/Administration",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The AI assistant, Lil' Timmy, functions as the Telepathic Nexus Nexus-Head, the": {
+      "name": "The AI assistant, Lil' Timmy, functions as the Telepathic Nexus Nexus-Head, the",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulations": {
+      "name": "Guild Regulations",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation \u00a7 301.3 and \u00a7 201.4 dictate procedures for administrative clear": {
+      "name": "Guild Regulation \u00a7 301.3 and \u00a7 201.4 dictate procedures for administrative clear",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Research and Development": {
+      "name": "Research and Development",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Chairman Toland is the nexus of Research and Development for the Corpus Corpus C": {
+      "name": "Chairman Toland is the nexus of Research and Development for the Corpus Corpus C",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky has a specialized department called the Corpus Corpus": {
+      "name": "The Guild of the Black Sky has a specialized department called the Corpus Corpus",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Cyfnerth": {
+      "name": "Cyfnerth",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Garon": {
+      "name": "Garon",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky is a major organization whose operations are governed": {
+      "name": "The Guild of the Black Sky is a major organization whose operations are governed",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Leadership/Authority": {
+      "name": "Guild Leadership/Authority",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "High Venture Brennen Farno serves as the High Priest of Pecune and ensures contr": {
+      "name": "High Venture Brennen Farno serves as the High Priest of Pecune and ensures contr",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Gods/Deities": {
+      "name": "Gods/Deities",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Pecune is the God of Wealth and Transaction, serving as the foundation of the Gu": {
+      "name": "Pecune is the God of Wealth and Transaction, serving as the foundation of the Gu",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation \u00a7 301.3 details requirements for insignia calibration and verif": {
+      "name": "Guild Regulation \u00a7 301.3 details requirements for insignia calibration and verif",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation \u00a7 201.4 outlines auditing procedures for non-compliance.": {
+      "name": "Guild Regulation \u00a7 201.4 outlines auditing procedures for non-compliance.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Research/Audit Procedures": {
+      "name": "Research/Audit Procedures",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Chairman Toland, the nexus of Research and Development for the Corpus Corpus Col": {
+      "name": "Chairman Toland, the nexus of Research and Development for the Corpus Corpus Col",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky - Corpus": {
+      "name": "Guild of the Black Sky - Corpus",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky": {
+      "name": "The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Logistics": {
+      "name": "Guild of the Black Sky Logistics",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky operates under a strict logistical framework governed": {
+      "name": "The Guild of the Black Sky operates under a strict logistical framework governed",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Hierarchy/Leadership": {
+      "name": "Guild Hierarchy/Leadership",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "High Venture Brennen Farno serves as the High Priest of Pecune, overseeing contr": {
+      "name": "High Venture Brennen Farno serves as the High Priest of Pecune, overseeing contr",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation": {
+      "name": "Guild Regulation",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation \u00a7 301.3 details procedures for insignia calibration and verific": {
+      "name": "Guild Regulation \u00a7 301.3 details procedures for insignia calibration and verific",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Garon Ironrock is the Operations Chair, a stout dwarf whose dedication to or": {
+      "name": "Sir Garon Ironrock is the Operations Chair, a stout dwarf whose dedication to or",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky is governed by High Venture Brennen Farno, who acts a": {
+      "name": "The Guild of the Black Sky is governed by High Venture Brennen Farno, who acts a",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation \u00a7 301.3 details the requirements for insignia calibration and v": {
+      "name": "Guild Regulation \u00a7 301.3 details the requirements for insignia calibration and v",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Operations": {
+      "name": "Guild Operations",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Chairman Toland serves as the nexus of Research and Development for the Corpus C": {
+      "name": "Chairman Toland serves as the nexus of Research and Development for the Corpus C",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Personnel": {
+      "name": "Guild Personnel",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Garon Ironrock is the Operations Chair, and he is terrified of butterflies.": {
+      "name": "Sir Garon Ironrock is the Operations Chair, and he is terrified of butterflies.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Operations": {
+      "name": "Guild of the Black Sky Operations",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky operates under the pragmatic prosperity sanctioned by": {
+      "name": "The Guild of the Black Sky operates under the pragmatic prosperity sanctioned by",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "High Venture Brennen Farno serves as the High Priest of Pecune and oversees the": {
+      "name": "High Venture Brennen Farno serves as the High Priest of Pecune and oversees the",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Regulation": {
+      "name": "Guild of the Black Sky Regulation",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation \u00a7 301.3 details procedures related to insignia calibration and": {
+      "name": "Guild Regulation \u00a7 301.3 details procedures related to insignia calibration and",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Overlords of the Guild of the Black Sky include Sir Garon Ironrock (Operatio": {
+      "name": "The Overlords of the Guild of the Black Sky include Sir Garon Ironrock (Operatio",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Personnel": {
+      "name": "Guild of the Black Sky Personnel",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild members include Nikos the Benevolent (Internal Harmony Officer), Elspeth O": {
+      "name": "Guild members include Nikos the Benevolent (Internal Harmony Officer), Elspeth O",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Osterra Geography": {
+      "name": "Osterra Geography",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Cyfnerth is located in Confluence.": {
+      "name": "Cyfnerth is located in Confluence.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky operates under a strict logistical and administrative": {
+      "name": "The Guild of the Black Sky operates under a strict logistical and administrative",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild Regulation \u00a7 301.3 and \u00a7 201.4 govern procedures related to insignia proto": {
+      "name": "Guild Regulation \u00a7 301.3 and \u00a7 201.4 govern procedures related to insignia proto",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Gods and Deities": {
+      "name": "Gods and Deities",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Pecune is the God of Wealth and Transaction, and High Venture Brennen Farno serv": {
+      "name": "Pecune is the God of Wealth and Transaction, and High Venture Brennen Farno serv",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky personnel include Nikos the Benevolent (Internal Harm": {
+      "name": "The Guild of the Black Sky personnel include Nikos the Benevolent (Internal Harm",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Osterra Geography/Location": {
+      "name": "Osterra Geography/Location",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Cyfnerth is known to be a visiting adventurer or a valued member of the Guild of": {
+      "name": "Cyfnerth is known to be a visiting adventurer or a valued member of the Guild of",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nikos": {
+      "name": "Nikos",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky.": {
+      "name": "Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Garon Ironrock is a disciplined martial figure described as an immovable mou": {
+      "name": "Sir Garon Ironrock is a disciplined martial figure described as an immovable mou",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Internal Harmony Officer is responsible for ensuring different departments o": {
+      "name": "The Internal Harmony Officer is responsible for ensuring different departments o",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Cast": {
+      "name": "The Cast",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Cast is a faction with members stationed in New Ravenfall, Eponore.": {
+      "name": "The Cast is a faction with members stationed in New Ravenfall, Eponore.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Eponore Geography": {
+      "name": "Eponore Geography",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall is a location within the kingdom of Eponore.": {
+      "name": "New Ravenfall is a location within the kingdom of Eponore.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Cedar Hill": {
+      "name": "Cedar Hill",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Trinity is a location within Cedar Hill.": {
+      "name": "Trinity is a location within Cedar Hill.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a travel waypoint or region within Osterra.": {
+      "name": "Confluence is a travel waypoint or region within Osterra.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky, res": {
+      "name": "Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky, res",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Garon Ironrock is a disciplined martial figure characterized as an immovable": {
+      "name": "Sir Garon Ironrock is a disciplined martial figure characterized as an immovable",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a vibrant waypoint for travelers across Osterra.": {
+      "name": "Confluence is a vibrant waypoint for travelers across Osterra.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Corpus Corpus Collegium is a research institution led by Chairman Toland.": {
+      "name": "The Corpus Corpus Collegium is a research institution led by Chairman Toland.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Eponore": {
+      "name": "Eponore",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Trinity is a location situated within Cedar Hill.": {
+      "name": "Trinity is a location situated within Cedar Hill.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a transit point for travelers moving through the realm.": {
+      "name": "Confluence is a transit point for travelers moving through the realm.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Toast and Melt is a food establishment owned or operated by Owain Fairwind.": {
+      "name": "Toast and Melt is a food establishment owned or operated by Owain Fairwind.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Garon Ironrock is a disciplined martial figure characterized by his immovabl": {
+      "name": "Sir Garon Ironrock is a disciplined martial figure characterized by his immovabl",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt": {
+      "name": "The Toast and Melt",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a culinary establishment in Confluence specializing in art": {
+      "name": "The Toast and Melt is a culinary establishment in Confluence specializing in art",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a vibrant waypoint for travelers across Osterra and contains vario": {
+      "name": "Confluence is a vibrant waypoint for travelers across Osterra and contains vario",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall is a location within the Kingdom of Eponore.": {
+      "name": "New Ravenfall is a location within the Kingdom of Eponore.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Eponore History": {
+      "name": "Eponore History",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Eponore experienced a period of severe food supply shortages during the most rec": {
+      "name": "Eponore experienced a period of severe food supply shortages during the most rec",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a location travelers pass through when moving between regions.": {
+      "name": "Confluence is a location travelers pass through when moving between regions.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a food establishment in Confluence specializing in artisan": {
+      "name": "The Toast and Melt is a food establishment in Confluence specializing in artisan",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall is a location within Eponore.": {
+      "name": "New Ravenfall is a location within Eponore.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witcher Lore": {
+      "name": "Witcher Lore",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witchers are specialized fighters who traditionally use steel weapons against hu": {
+      "name": "Witchers are specialized fighters who traditionally use steel weapons against hu",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan": {
+      "name": "The Morrigan",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan is a monster of such profound significance that even silver weaponr": {
+      "name": "The Morrigan is a monster of such profound significance that even silver weaponr",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a culinary establishment in Confluence specializing in opt": {
+      "name": "The Toast and Melt is a culinary establishment in Confluence specializing in opt",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a vibrant waypoint for travelers across Osterra and serves as a hu": {
+      "name": "Confluence is a vibrant waypoint for travelers across Osterra and serves as a hu",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall is a location within Eponore containing a Castle Stronghold and an": {
+      "name": "New Ravenfall is a location within Eponore containing a Castle Stronghold and an",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witchers are specialized fighters who utilize steel weapons for humans and silve": {
+      "name": "Witchers are specialized fighters who utilize steel weapons for humans and silve",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan is a significant and terrifying entity/monster described as an 'ent": {
+      "name": "The Morrigan is a significant and terrifying entity/monster described as an 'ent",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Trinity is a location or destination within Cedar Hill.": {
+      "name": "Trinity is a location or destination within Cedar Hill.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a location that travelers pass through when moving between regions": {
+      "name": "Confluence is a location that travelers pass through when moving between regions",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Guild of the Black Sky utilizes an Internal Harmony Officer to ensure variou": {
+      "name": "The Guild of the Black Sky utilizes an Internal Harmony Officer to ensure variou",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a culinary establishment in Confluence specializing in gou": {
+      "name": "The Toast and Melt is a culinary establishment in Confluence specializing in gou",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall is a location within Eponore that suffered a siege by The Morrigan": {
+      "name": "New Ravenfall is a location within Eponore that suffered a siege by The Morrigan",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan is a powerful entity of nightmares capable of inflicting the 'Night": {
+      "name": "The Morrigan is a powerful entity of nightmares capable of inflicting the 'Night",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Nightmare Hex": {
+      "name": "The Nightmare Hex",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Nightmare Hex is a psychological ailment caused by proximity to The Morrigan": {
+      "name": "The Nightmare Hex is a psychological ailment caused by proximity to The Morrigan",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witchers are specialized combatants who traditionally use steel weapons against": {
+      "name": "Witchers are specialized combatants who traditionally use steel weapons against",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Linaius": {
+      "name": "Linaius",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "entities": {
+      "name": "entities",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a food establishment located in the city of Confluence, kn": {
+      "name": "The Toast and Melt is a food establishment located in the city of Confluence, kn",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan is an entity of nightmares capable of inflicting the 'Nightmare Hex": {
+      "name": "The Morrigan is an entity of nightmares capable of inflicting the 'Nightmare Hex",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nightmare Hex": {
+      "name": "Nightmare Hex",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Nightmare Hex is a psychological condition caused by proximity to The Morrig": {
+      "name": "The Nightmare Hex is a psychological condition caused by proximity to The Morrig",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall": {
+      "name": "New Ravenfall",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall is a location within Eponore that recently suffered a siege by The": {
+      "name": "New Ravenfall is a location within Eponore that recently suffered a siege by The",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Artorias": {
+      "name": "Sir Artorias",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Artorias is a former Witcher who uses steel for humans and silver for monste": {
+      "name": "Sir Artorias is a former Witcher who uses steel for humans and silver for monste",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Toast and Melt is a food establishment run by Owain Fairwind.": {
+      "name": "Toast and Melt is a food establishment run by Owain Fairwind.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Eponore contains the Castle Stronghold Infirmary and the settlement of New Raven": {
+      "name": "Eponore contains the Castle Stronghold Infirmary and the settlement of New Raven",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a food establishment located in Confluence that specialize": {
+      "name": "The Toast and Melt is a food establishment located in Confluence that specialize",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Nightmare Hex is a psychological ailment that distorts perception, making ev": {
+      "name": "The Nightmare Hex is a psychological ailment that distorts perception, making ev",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Siege of New Ravenfall": {
+      "name": "Siege of New Ravenfall",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan conducted a siege on New Ravenfall during the Rites of Spring, leav": {
+      "name": "The Morrigan conducted a siege on New Ravenfall during the Rites of Spring, leav",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Cast is working to patch security gaps along the borders between Eponore, th": {
+      "name": "The Cast is working to patch security gaps along the borders between Eponore, th",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Toast and Melt is an establishment run by Owain Fairwind; it is known for being": {
+      "name": "Toast and Melt is an establishment run by Owain Fairwind; it is known for being",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witcher Traditions": {
+      "name": "Witcher Traditions",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witchers traditionally use steel weapons against humans and silver weapons again": {
+      "name": "Witchers traditionally use steel weapons against humans and silver weapons again",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Guild of the Black Sky Roles": {
+      "name": "Guild of the Black Sky Roles",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Internal Harmony Officer is responsible for ensuring departmental cohesion w": {
+      "name": "The Internal Harmony Officer is responsible for ensuring departmental cohesion w",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a culinary establishment located in Confluence known for i": {
+      "name": "The Toast and Melt is a culinary establishment located in Confluence known for i",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan is a powerful entity of nightmares who conducted a siege on New Rav": {
+      "name": "The Morrigan is a powerful entity of nightmares who conducted a siege on New Rav",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Nightmare Hex is a psychological ailment caused by The Morrigan that distort": {
+      "name": "The Nightmare Hex is a psychological ailment caused by The Morrigan that distort",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nightmare Corruption": {
+      "name": "Nightmare Corruption",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nightmare Corruption is a physiological ailment caused by consuming corrupted le": {
+      "name": "Nightmare Corruption is a physiological ailment caused by consuming corrupted le",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Eponore Leylines": {
+      "name": "Eponore Leylines",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The leylines of Eponore contain residual Nightmare Magic following the siege of": {
+      "name": "The leylines of Eponore contain residual Nightmare Magic following the siege of",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Cast is a faction involved in securing borders between Eponore, the Grove, a": {
+      "name": "The Cast is a faction involved in securing borders between Eponore, the Grove, a",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witchers utilize steel weapons against humans and silver weapons against monster": {
+      "name": "Witchers utilize steel weapons against humans and silver weapons against monster",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Toast and Melt is an establishment run by Owain Fairwind that does not honor wor": {
+      "name": "Toast and Melt is an establishment run by Owain Fairwind that does not honor wor",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "the circle": {
+      "name": "the circle",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a culinary establishment in Confluence known for experimen": {
+      "name": "The Toast and Melt is a culinary establishment in Confluence known for experimen",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "the damage she caused": {
+      "name": "the damage she caused",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan is a monstrous entity who slaughtered the Prismatic Troupe, killed": {
+      "name": "The Morrigan is a monstrous entity who slaughtered the Prismatic Troupe, killed",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A physiological ailment caused by consuming corrupted leyline essence; it causes": {
+      "name": "A physiological ailment caused by consuming corrupted leyline essence; it causes",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan laid siege to New Ravenfall during the Rites of Spring, razing all": {
+      "name": "The Morrigan laid siege to New Ravenfall during the Rites of Spring, razing all",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Following the siege of New Ravenfall, the leylines of Eponore contain residual N": {
+      "name": "Following the siege of New Ravenfall, the leylines of Eponore contain residual N",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A common Witcher philosophy involves using steel against humans and silver again": {
+      "name": "A common Witcher philosophy involves using steel against humans and silver again",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Toast and Melt is a food establishment run by Owain Fairwind; the owner refuses": {
+      "name": "Toast and Melt is a food establishment run by Owain Fairwind; the owner refuses",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Sir Garon Ironrock is a disciplined martial figure characterized by immense stre": {
+      "name": "Sir Garon Ironrock is a disciplined martial figure characterized by immense stre",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan (formerly Caenis) is a primary antagonist who stole the mantle of t": {
+      "name": "The Morrigan (formerly Caenis) is a primary antagonist who stole the mantle of t",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A city in Eponore that was razed by The Morrigan during the Rites of Spring, lea": {
+      "name": "A city in Eponore that was razed by The Morrigan during the Rites of Spring, lea",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Cast is a faction in Eponore currently working to patch gaps along the borde": {
+      "name": "The Cast is a faction in Eponore currently working to patch gaps along the borde",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witchers utilize steel for fighting humans and silver for fighting monsters.": {
+      "name": "Witchers utilize steel for fighting humans and silver for fighting monsters.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Historical Casualties": {
+      "name": "Historical Casualties",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Notable victims of The Morrigan include Sir Artorias, Aoibhin of the House of Si": {
+      "name": "Notable victims of The Morrigan include Sir Artorias, Aoibhin of the House of Si",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Confluence is a vibrant waypoint for travelers across Osterra and serves as a lo": {
+      "name": "Confluence is a vibrant waypoint for travelers across Osterra and serves as a lo",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Formerly known as Caenis, The Morrigan is a monster who slaughtered the Prismati": {
+      "name": "Formerly known as Caenis, The Morrigan is a monster who slaughtered the Prismati",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A psychological ailment caused by The Morrigan that distorts perception, making": {
+      "name": "A psychological ailment caused by The Morrigan that distorts perception, making",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "New Ravenfall is a key location in Eponore that suffered heavy damage during The": {
+      "name": "New Ravenfall is a key location in Eponore that suffered heavy damage during The",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Magic Laws": {
+      "name": "Magic Laws",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Everwar Curse allows the dead (such as Sir Artorias, Aoibhin, and Elboron) t": {
+      "name": "The Everwar Curse allows the dead (such as Sir Artorias, Aoibhin, and Elboron) t",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Witchers utilize steel weapons for humans and silver weapons for monsters.": {
+      "name": "Witchers utilize steel weapons for humans and silver weapons for monsters.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Dane McKaelish is a member of The Grove who provides anti-corruption potions.": {
+      "name": "Dane McKaelish is a member of The Grove who provides anti-corruption potions.",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "my knowledge": {
+      "name": "my knowledge",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Trinity": {
+      "name": "Trinity",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan (formerly Caenis) is a powerful entity who stole the mantle of the": {
+      "name": "The Morrigan (formerly Caenis) is a powerful entity who stole the mantle of the",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan's Atrocities": {
+      "name": "The Morrigan's Atrocities",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Morrigan slaughtered the Prismatic Troupe, killed Sir Artorias in the Grand": {
+      "name": "The Morrigan slaughtered the Prismatic Troupe, killed Sir Artorias in the Grand",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A psychological ailment caused by proximity to The Morrigan that distorts percep": {
+      "name": "A psychological ailment caused by proximity to The Morrigan that distorts percep",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "A city in Eponore that was largely razed by The Morrigan during her siege, leavi": {
+      "name": "A city in Eponore that was largely razed by The Morrigan during her siege, leavi",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Nightmare Corruption Cure": {
+      "name": "Nightmare Corruption Cure",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The cure for Nightmare Corruption involves administering 'Medical Armor' (analge": {
+      "name": "The cure for Nightmare Corruption involves administering 'Medical Armor' (analge",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "The Toast and Melt is a culinary establishment located in Confluence that specia": {
+      "name": "The Toast and Melt is a culinary establishment located in Confluence that specia",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    },
+    "Owain": {
+      "name": "Owain",
+      "type": "concept",
+      "aliases": [],
+      "metadata": {}
+    }
+  },
+  "triples": [
+    {
+      "subject": "Guild of the Black Sky",
+      "relation": "HEADQUARTERED_IN",
+      "object": "City of Confluence",
+      "source": "baseline_lore",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Grove",
+      "relation": "LOCATED_IN",
+      "object": "Haven",
+      "source": "baseline_lore",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Kingdom of Eponore",
+      "relation": "LOCATED_IN",
+      "object": "Solaria",
+      "source": "baseline_lore",
+      "confidence": 1.0
+    },
+    {
+      "subject": "White Ravens",
+      "relation": "HEADQUARTERED_IN",
+      "object": "Vetus Mundi",
+      "source": "baseline_lore",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Sir Garon Ironrock",
+      "relation": "OPERATIONS_CHAIR_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "High Venture Brennen Farno",
+      "relation": "TRADE_CHAIR_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Chairman Toland",
+      "relation": "RND_CHAIR_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Chairman Toland",
+      "relation": "DIRECTS",
+      "object": "Corpus Corpus Collegium",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Corpus Corpus Collegium",
+      "relation": "DEPARTMENT_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Executive Chef Cyfnerth",
+      "relation": "HEAD_CHEF_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nikos the Benevolent",
+      "relation": "HARMONY_OFFICER_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Lil' Timmy",
+      "relation": "LOGISTICS_COORDINATOR_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Elspeth Ortell",
+      "relation": "BATTLE_MAGE_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Dane McKaelish",
+      "relation": "MEMBER_OF",
+      "object": "The Grove",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Dane McKaelish",
+      "relation": "RESIDES_IN",
+      "object": "Haven",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "High Priestess Oonagh",
+      "relation": "LEADER_OF",
+      "object": "The Grove",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky",
+      "relation": "LORE_FACT",
+      "object": "Owain Fairwind is the First Aeronaut of the Guild of the Black Sky.",
+      "source": "distillation_toland",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "Owain Fairwind owns the establishment known as Toast and Melt.",
+      "source": "distillation_toland",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a location where a tall masked wrestler, referred to as the Great",
+      "source": "distillation_toland",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a location where the tall masked wrestler, the Great Blue Heron, o",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky is a major organization whose logistical infrastructu",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Structure/Leadership",
+      "relation": "LORE_FACT",
+      "object": "High Venture Brennen Farno serves as the High Priest of Pecune, ensuring contrac",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky is governed by High Venture Brennen Farno, the High P",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Pecune",
+      "relation": "LORE_FACT",
+      "object": "Pecune is the God of Wealth and Transaction, governing the flow of commerce and",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Orc Physiology",
+      "relation": "LORE_FACT",
+      "object": "A typical adult Orc vessel contains between three hundred and four hundred pound",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Provisioning Recipes",
+      "relation": "LORE_FACT",
+      "object": "A successful Orc provision matrix includes components like brown sugar, salt, pe",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Leadership",
+      "relation": "LORE_FACT",
+      "object": "Elspeth Ortell is the Battle-Mage of the Guild of the Black Sky, possessing exce",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Structure/Bureaucracy",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky is structured around Overlords such as Sir Garon, Bre",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Logistics Department",
+      "relation": "LORE_FACT",
+      "object": "Riastrad Ulster chairs the Logistics and Infrastructure Department, responsible",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Mercenary Factions",
+      "relation": "LORE_FACT",
+      "object": "The Blackthorn Company is an elite mercenary warband known for heavy armor and s",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Geopolitics",
+      "relation": "LORE_FACT",
+      "object": "The Blackthorn Company represents raw, kinetic force contrasting with the Guild'",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Magical Code of Regulations",
+      "relation": "LORE_FACT",
+      "object": "A Magical Code of Regulations exists and is used to check for magical law violat",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Structure",
+      "relation": "LORE_FACT",
+      "object": "The Telepathic Nexus Nexus-Head is the central processing hub for the Guild of t",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Leadership",
+      "relation": "LORE_FACT",
+      "object": "High Venture Brennen Farno is the High Priest of Pecune, responsible for ensurin",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Deity of Pecune",
+      "relation": "LORE_FACT",
+      "object": "Pecune is the God of Wealth and Transaction, governing the flow of commerce and",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Philosophy",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky thrives on strict adherence to procedure, meticulous",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Geth Faction",
+      "relation": "LORE_FACT",
+      "object": "The Geth faction exists outside of bureaucracy due to their independent nature.",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Structure",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky is governed and overseen by High Venture Brennen Farn",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Logistics/Administration",
+      "relation": "LORE_FACT",
+      "object": "The AI assistant, Lil' Timmy, functions as the Telepathic Nexus Nexus-Head, the",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Regulations",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 301.3 and \u00a7 201.4 dictate procedures for administrative clear",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Research and Development",
+      "relation": "LORE_FACT",
+      "object": "Chairman Toland is the nexus of Research and Development for the Corpus Corpus C",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky has a specialized department called the Corpus Corpus",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Cyfnerth",
+      "relation": "MENTIONED_FACT_ABOUT",
+      "object": "Garon",
+      "source": "dialogue_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Structure",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky is a major organization whose operations are governed",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Leadership/Authority",
+      "relation": "LORE_FACT",
+      "object": "High Venture Brennen Farno serves as the High Priest of Pecune and ensures contr",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Gods/Deities",
+      "relation": "LORE_FACT",
+      "object": "Pecune is the God of Wealth and Transaction, serving as the foundation of the Gu",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Regulations",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 301.3 details requirements for insignia calibration and verif",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Regulations",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 201.4 outlines auditing procedures for non-compliance.",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Research/Audit Procedures",
+      "relation": "LORE_FACT",
+      "object": "Chairman Toland, the nexus of Research and Development for the Corpus Corpus Col",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky - Corpus",
+      "relation": "LORE_FACT",
+      "object": "The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Logistics",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky operates under a strict logistical framework governed",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Hierarchy/Leadership",
+      "relation": "LORE_FACT",
+      "object": "High Venture Brennen Farno serves as the High Priest of Pecune, overseeing contr",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Regulation",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 301.3 details procedures for insignia calibration and verific",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Regulation",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 201.4 outlines auditing procedures for non-compliance.",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Corpus Corpus Collegium",
+      "relation": "LORE_FACT",
+      "object": "The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Sir Garon Ironrock",
+      "relation": "LORE_FACT",
+      "object": "Sir Garon Ironrock is the Operations Chair, a stout dwarf whose dedication to or",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Structure",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky is governed by High Venture Brennen Farno, who acts a",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Regulations",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 301.3 details the requirements for insignia calibration and v",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Operations",
+      "relation": "LORE_FACT",
+      "object": "Chairman Toland serves as the nexus of Research and Development for the Corpus C",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Structure",
+      "relation": "LORE_FACT",
+      "object": "The Corpus Corpus Collegium is the specialized arm of the Guild of the Black Sky",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Personnel",
+      "relation": "LORE_FACT",
+      "object": "Sir Garon Ironrock is the Operations Chair, and he is terrified of butterflies.",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Operations",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky operates under the pragmatic prosperity sanctioned by",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Leadership",
+      "relation": "LORE_FACT",
+      "object": "High Venture Brennen Farno serves as the High Priest of Pecune and oversees the",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Regulation",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 301.3 details procedures related to insignia calibration and",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Regulation",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 201.4 outlines auditing procedures for non-compliance.",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Corpus Corpus Collegium",
+      "relation": "LORE_FACT",
+      "object": "Chairman Toland is the nexus of Research and Development for the Corpus Corpus C",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Leadership",
+      "relation": "LORE_FACT",
+      "object": "The Overlords of the Guild of the Black Sky include Sir Garon Ironrock (Operatio",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Personnel",
+      "relation": "LORE_FACT",
+      "object": "Guild members include Nikos the Benevolent (Internal Harmony Officer), Elspeth O",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Osterra Geography",
+      "relation": "LORE_FACT",
+      "object": "Cyfnerth is located in Confluence.",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Operations",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky operates under a strict logistical and administrative",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Leadership",
+      "relation": "LORE_FACT",
+      "object": "Chairman Toland is the nexus of Research and Development for the Corpus Corpus C",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild Regulation",
+      "relation": "LORE_FACT",
+      "object": "Guild Regulation \u00a7 301.3 and \u00a7 201.4 govern procedures related to insignia proto",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Gods and Deities",
+      "relation": "LORE_FACT",
+      "object": "Pecune is the God of Wealth and Transaction, and High Venture Brennen Farno serv",
+      "source": "distillation_elspeth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Personnel",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky personnel include Nikos the Benevolent (Internal Harm",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Osterra Geography/Location",
+      "relation": "LORE_FACT",
+      "object": "Cyfnerth is known to be a visiting adventurer or a valued member of the Guild of",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nikos",
+      "relation": "LORE_FACT",
+      "object": "Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky.",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Sir Garon Ironrock",
+      "relation": "LORE_FACT",
+      "object": "Sir Garon Ironrock is a disciplined martial figure described as an immovable mou",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Operations",
+      "relation": "LORE_FACT",
+      "object": "The Internal Harmony Officer is responsible for ensuring different departments o",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Cast",
+      "relation": "LORE_FACT",
+      "object": "The Cast is a faction with members stationed in New Ravenfall, Eponore.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Geography",
+      "relation": "LORE_FACT",
+      "object": "New Ravenfall is a location within the kingdom of Eponore.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Cedar Hill",
+      "relation": "LORE_FACT",
+      "object": "Trinity is a location within Cedar Hill.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a travel waypoint or region within Osterra.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nikos",
+      "relation": "LORE_FACT",
+      "object": "Nikos serves as the Internal Harmony Officer for the Guild of the Black Sky, res",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Sir Garon Ironrock",
+      "relation": "LORE_FACT",
+      "object": "Sir Garon Ironrock is a disciplined martial figure characterized as an immovable",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a vibrant waypoint for travelers across Osterra.",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Corpus Corpus Collegium",
+      "relation": "LORE_FACT",
+      "object": "The Corpus Corpus Collegium is a research institution led by Chairman Toland.",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore",
+      "relation": "LORE_FACT",
+      "object": "New Ravenfall is a location within the kingdom of Eponore.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Cedar Hill",
+      "relation": "LORE_FACT",
+      "object": "Trinity is a location situated within Cedar Hill.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a transit point for travelers moving through the realm.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "Toast and Melt is a food establishment owned or operated by Owain Fairwind.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Sir Garon Ironrock",
+      "relation": "LORE_FACT",
+      "object": "Sir Garon Ironrock is a disciplined martial figure characterized by his immovabl",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a culinary establishment in Confluence specializing in art",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a vibrant waypoint for travelers across Osterra and contains vario",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore History",
+      "relation": "LORE_FACT",
+      "object": "Eponore experienced a period of severe food supply shortages during the most rec",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a location travelers pass through when moving between regions.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a food establishment in Confluence specializing in artisan",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore",
+      "relation": "LORE_FACT",
+      "object": "New Ravenfall is a location within Eponore.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Lore",
+      "relation": "LORE_FACT",
+      "object": "Witchers are specialized fighters who traditionally use steel weapons against hu",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan is a monster of such profound significance that even silver weaponr",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a culinary establishment in Confluence specializing in opt",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a vibrant waypoint for travelers across Osterra and serves as a hu",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Geography",
+      "relation": "LORE_FACT",
+      "object": "New Ravenfall is a location within Eponore containing a Castle Stronghold and an",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Lore",
+      "relation": "LORE_FACT",
+      "object": "Witchers are specialized fighters who utilize steel weapons for humans and silve",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan is a significant and terrifying entity/monster described as an 'ent",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Cedar Hill",
+      "relation": "LORE_FACT",
+      "object": "Trinity is a location or destination within Cedar Hill.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a location that travelers pass through when moving between regions",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Operations",
+      "relation": "LORE_FACT",
+      "object": "The Guild of the Black Sky utilizes an Internal Harmony Officer to ensure variou",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a culinary establishment in Confluence specializing in gou",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Geography",
+      "relation": "LORE_FACT",
+      "object": "New Ravenfall is a location within Eponore that suffered a siege by The Morrigan",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan is a powerful entity of nightmares capable of inflicting the 'Night",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Nightmare Hex",
+      "relation": "LORE_FACT",
+      "object": "The Nightmare Hex is a psychological ailment caused by proximity to The Morrigan",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Lore",
+      "relation": "LORE_FACT",
+      "object": "Witchers are specialized combatants who traditionally use steel weapons against",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Linaius",
+      "relation": "RESIDES_IN",
+      "object": "entities",
+      "source": "dialogue_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a food establishment located in the city of Confluence, kn",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan is an entity of nightmares capable of inflicting the 'Nightmare Hex",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nightmare Hex",
+      "relation": "LORE_FACT",
+      "object": "The Nightmare Hex is a psychological condition caused by proximity to The Morrig",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "New Ravenfall",
+      "relation": "LORE_FACT",
+      "object": "New Ravenfall is a location within Eponore that recently suffered a siege by The",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Sir Artorias",
+      "relation": "LORE_FACT",
+      "object": "Sir Artorias is a former Witcher who uses steel for humans and silver for monste",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "Toast and Melt is a food establishment run by Owain Fairwind.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Geography",
+      "relation": "LORE_FACT",
+      "object": "Eponore contains the Castle Stronghold Infirmary and the settlement of New Raven",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a food establishment located in Confluence that specialize",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Nightmare Hex",
+      "relation": "LORE_FACT",
+      "object": "The Nightmare Hex is a psychological ailment that distorts perception, making ev",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Siege of New Ravenfall",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan conducted a siege on New Ravenfall during the Rites of Spring, leav",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Geography",
+      "relation": "LORE_FACT",
+      "object": "The Cast is working to patch security gaps along the borders between Eponore, th",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "Toast and Melt is an establishment run by Owain Fairwind; it is known for being",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Traditions",
+      "relation": "LORE_FACT",
+      "object": "Witchers traditionally use steel weapons against humans and silver weapons again",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Guild of the Black Sky Roles",
+      "relation": "LORE_FACT",
+      "object": "The Internal Harmony Officer is responsible for ensuring departmental cohesion w",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a culinary establishment located in Confluence known for i",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan is a powerful entity of nightmares who conducted a siege on New Rav",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nightmare Hex",
+      "relation": "LORE_FACT",
+      "object": "The Nightmare Hex is a psychological ailment caused by The Morrigan that distort",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nightmare Corruption",
+      "relation": "LORE_FACT",
+      "object": "Nightmare Corruption is a physiological ailment caused by consuming corrupted le",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Leylines",
+      "relation": "LORE_FACT",
+      "object": "The leylines of Eponore contain residual Nightmare Magic following the siege of",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Cast",
+      "relation": "LORE_FACT",
+      "object": "The Cast is a faction involved in securing borders between Eponore, the Grove, a",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Lore",
+      "relation": "LORE_FACT",
+      "object": "Witchers utilize steel weapons against humans and silver weapons against monster",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "Toast and Melt is an establishment run by Owain Fairwind that does not honor wor",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Linaius",
+      "relation": "RESIDES_IN",
+      "object": "the circle",
+      "source": "dialogue_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a culinary establishment in Confluence known for experimen",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Linaius",
+      "relation": "RESIDES_IN",
+      "object": "the damage she caused",
+      "source": "dialogue_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan is a monstrous entity who slaughtered the Prismatic Troupe, killed",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Nightmare Hex",
+      "relation": "LORE_FACT",
+      "object": "The Nightmare Hex is a psychological ailment caused by The Morrigan that distort",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nightmare Corruption",
+      "relation": "LORE_FACT",
+      "object": "A physiological ailment caused by consuming corrupted leyline essence; it causes",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Siege of New Ravenfall",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan laid siege to New Ravenfall during the Rites of Spring, razing all",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Leylines",
+      "relation": "LORE_FACT",
+      "object": "Following the siege of New Ravenfall, the leylines of Eponore contain residual N",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Traditions",
+      "relation": "LORE_FACT",
+      "object": "A common Witcher philosophy involves using steel against humans and silver again",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "Toast and Melt is a food establishment run by Owain Fairwind; the owner refuses",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Sir Garon Ironrock",
+      "relation": "LORE_FACT",
+      "object": "Sir Garon Ironrock is a disciplined martial figure characterized by immense stre",
+      "source": "distillation_cyfnerth",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan (formerly Caenis) is a primary antagonist who stole the mantle of t",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "New Ravenfall",
+      "relation": "LORE_FACT",
+      "object": "A city in Eponore that was razed by The Morrigan during the Rites of Spring, lea",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Cast",
+      "relation": "LORE_FACT",
+      "object": "The Cast is a faction in Eponore currently working to patch gaps along the borde",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Lore",
+      "relation": "LORE_FACT",
+      "object": "Witchers utilize steel for fighting humans and silver for fighting monsters.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Historical Casualties",
+      "relation": "LORE_FACT",
+      "object": "Notable victims of The Morrigan include Sir Artorias, Aoibhin of the House of Si",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Confluence",
+      "relation": "LORE_FACT",
+      "object": "Confluence is a vibrant waypoint for travelers across Osterra and serves as a lo",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "Formerly known as Caenis, The Morrigan is a monster who slaughtered the Prismati",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nightmare Hex",
+      "relation": "LORE_FACT",
+      "object": "A psychological ailment caused by The Morrigan that distorts perception, making",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Eponore Geography",
+      "relation": "LORE_FACT",
+      "object": "New Ravenfall is a key location in Eponore that suffered heavy damage during The",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Magic Laws",
+      "relation": "LORE_FACT",
+      "object": "The Everwar Curse allows the dead (such as Sir Artorias, Aoibhin, and Elboron) t",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Witcher Traditions",
+      "relation": "LORE_FACT",
+      "object": "Witchers utilize steel weapons for humans and silver weapons for monsters.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Grove",
+      "relation": "LORE_FACT",
+      "object": "Dane McKaelish is a member of The Grove who provides anti-corruption potions.",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Linaius",
+      "relation": "RESIDES_IN",
+      "object": "my knowledge",
+      "source": "dialogue_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Linaius",
+      "relation": "RESIDES_IN",
+      "object": "Trinity",
+      "source": "dialogue_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan (formerly Caenis) is a powerful entity who stole the mantle of the",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Morrigan's Atrocities",
+      "relation": "LORE_FACT",
+      "object": "The Morrigan slaughtered the Prismatic Troupe, killed Sir Artorias in the Grand",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nightmare Hex",
+      "relation": "LORE_FACT",
+      "object": "A psychological ailment caused by proximity to The Morrigan that distorts percep",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "New Ravenfall",
+      "relation": "LORE_FACT",
+      "object": "A city in Eponore that was largely razed by The Morrigan during her siege, leavi",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Nightmare Corruption Cure",
+      "relation": "LORE_FACT",
+      "object": "The cure for Nightmare Corruption involves administering 'Medical Armor' (analge",
+      "source": "distillation_linaius",
+      "confidence": 1.0
+    },
+    {
+      "subject": "The Toast and Melt",
+      "relation": "LORE_FACT",
+      "object": "The Toast and Melt is a culinary establishment located in Confluence that specia",
+      "source": "distillation_owain_fairwind",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Owain",
+      "relation": "FIRST_AERONAUT_OF",
+      "object": "Guild of the Black Sky",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    },
+    {
+      "subject": "Owain",
+      "relation": "OWNS",
+      "object": "Toast and Melt",
+      "source": "baseline_roster",
+      "confidence": 1.0
+    }
+  ]
+}

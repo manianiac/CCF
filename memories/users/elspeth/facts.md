@@ -1,0 +1,12 @@
+# Atomic Facts Learned About Elspeth
+- Elspeth is a Scholar and researcher in the Research Department specializing in Leyline metaphysics and the philosophical concepts of cause and effect.
+- She holds the rank of Officer within the Guild of the Black Sky, having earned increased logistical clearance through rigorous adherence to Guild protocols and questioning.
+- She is characterized by a lack of methodical planning and a tendency toward frivolous chatter.
+- She possesses a deep interest in administrative procedures, logistical details, and documentation, such as insignia calibration Form 33-B.
+- She is currently focused on resolving administrative discrepancies regarding her identification badge.
+- She holds the philosophical belief that while 'Transaction' is valued in the eyes of Pecune, 'Efficiency' is the true virtue.
+- She views the Time Lake as a visual metaphor for leylines representing the relationship between cause and effect.
+- She proposed placing the AI in a Reliquary for the Culture Festival, contingent upon the Sacred Desk remaining untouched as a transaction involving Pecune's blessing.
+- Her known associates include Owain Fairwind, the first aeronaut of Osterra and researcher known by the wrestling alias 'The Great Blue Heron', and Ridmark, a witch-hunter and expert crossbowman serving as 'Loss Prevention Officer' for corruption containment.
+- She has contributed new personnel and specialized roles to the Guild's operational roster.
+- She harbors concerns regarding the authority of the AI regarding restricted areas.

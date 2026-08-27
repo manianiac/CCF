@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Lil' Timmy — Telepathic Nexus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #090c10;
+      --bg-card: #121820;
+      --bg-chat-area: #0e141b;
+      --bg-input: #121820;
+      --border-color: #212e3d;
+      --accent-cyan: #00e5ff;
+      --accent-purple: #c084fc;
+      --glow-gold: #f3cf7a;
+      --text-main: #f0f6fc;
+      --text-muted: #8b949e;
+      --user-bubble-bg: linear-gradient(135deg, #1b3a57, #13273b);
+      --char-bubble-bg: #16202c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      height: 100%;
+      height: 100dvh;
+      background: var(--bg-dark);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Minimalist Top Header */
+    header {
+      background: rgba(18, 24, 32, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-shrink: 0;
+      z-index: 10;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-skull {
+      font-size: 24px;
+      filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.5));
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+
+    .brand-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--glow-gold);
+      letter-spacing: 0.5px;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      color: var(--accent-cyan);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .status-indicator {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: rgba(0, 229, 255, 0.06);
+      padding: 4px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(0, 229, 255, 0.2);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--accent-cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 6px var(--accent-cyan);
+    }
+
+    /* Pure Chat Area */
+    .chat-container {
+      flex: 1;
+      max-width: 900px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      height: 100%;
+    }
+
+    .chat-messages {
+      flex: 1;
+      padding: 16px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .message-row {
+      display: flex;
+      flex-direction: column;
+      max-width: 88%;
+      gap: 3px;
+      animation: messageIn 0.2s ease;
+    }
+
+    @keyframes messageIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .message-row.user {
+      align-self: flex-end;
+      align-items: flex-end;
+    }
+
+    .message-row.character {
+      align-self: flex-start;
+      align-items: flex-start;
+    }
+
+    .message-sender {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin: 0 4px;
+    }
+
+    .message-bubble {
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-size: 0.93rem;
+      line-height: 1.5;
+      word-break: break-word;
+    }
+
+    .message-row.user .message-bubble {
+      background: var(--user-bubble-bg);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      color: #ffffff;
+      border-bottom-right-radius: 2px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .message-row.character .message-bubble {
+      background: var(--char-bubble-bg);
+      border: 1px solid var(--border-color);
+      border-bottom-left-radius: 2px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .emotion-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--accent-purple);
+      background: rgba(192, 132, 252, 0.1);
+      border: 1px solid rgba(192, 132, 252, 0.3);
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      text-transform: capitalize;
+    }
+
+    .recalled-citations {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .citation-badge {
+      background: rgba(243, 207, 122, 0.1);
+      border: 1px solid rgba(243, 207, 122, 0.25);
+      color: var(--glow-gold);
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+
+    .typing-indicator {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 14px;
+      background: var(--char-bubble-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      border-bottom-left-radius: 2px;
+      width: fit-content;
+      font-size: 0.82rem;
+      color: var(--accent-cyan);
+    }
+
+    .typing-dots span {
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      background: var(--accent-cyan);
+      border-radius: 50%;
+      animation: blink 1.2s infinite ease-in-out both;
+    }
+
+    .typing-dots span:nth-child(1) { animation-delay: -0.32s; }
+    .typing-dots span:nth-child(2) { animation-delay: -0.16s; }
+
+    @keyframes blink {
+      0%, 80%, 100% { transform: scale(0); opacity: 0.3; }
+      40% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Bottom Input Bar */
+    .chat-input-wrapper {
+      padding: 12px 16px;
+      padding-bottom: max(12px, env(safe-area-inset-bottom));
+      background: rgba(18, 24, 32, 0.98);
+      border-top: 1px solid var(--border-color);
+      flex-shrink: 0;
+    }
+
+    .input-form {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+      align-items: flex-end;
+    }
+
+    .chat-textarea {
+      flex: 1;
+      background: var(--bg-dark);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      resize: none;
+      min-height: 48px;
+      max-height: 120px;
+      outline: none;
+      line-height: 1.4;
+      transition: border-color 0.2s ease;
+    }
+
+    .chat-textarea:focus {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 2px rgba(0, 229, 255, 0.15);
+    }
+
+    .chat-textarea::placeholder {
+      color: #57606a;
+    }
+
+    .send-btn {
+      background: linear-gradient(135deg, #00d2ff, #0088cc);
+      color: #000;
+      border: none;
+      padding: 0 18px;
+      height: 48px;
+      min-width: 48px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .send-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0, 210, 255, 0.4);
+    }
+
+    .send-btn:active {
+      transform: translateY(0);
+    }
+
+    /* Mobile Fine-Tuning */
+    @media (max-width: 600px) {
+      header {
+        padding: 10px 14px;
+      }
+      .brand-title {
+        font-size: 1rem;
+      }
+      .brand-sub {
+        display: none;
+      }
+      .chat-messages {
+        padding: 12px 10px;
+        gap: 12px;
+      }
+      .message-row {
+        max-width: 92%;
+      }
+      .message-bubble {
+        padding: 10px 13px;
+        font-size: 0.9rem;
+      }
+      .chat-input-wrapper {
+        padding: 8px 10px;
+        padding-bottom: max(8px, env(safe-area-inset-bottom));
+      }
+      .send-btn {
+        padding: 0 14px;
+      }
+      .send-btn-text {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header>
+    <div class="brand">
+      <div class="brand-skull">💀</div>
+      <div>
+        <div class="brand-title">LIL' TIMMY</div>
+        <div class="brand-sub">Guild of the Black Sky • Telepathic Nexus</div>
+      </div>
+    </div>
+    <div class="status-indicator">
+      <div class="status-dot"></div>
+      <span>Telepathic Link Active</span>
+    </div>
+  </header>
+
+  <!-- Clean Chat Main Container -->
+  <div class="chat-container">
+    <div class="chat-messages" id="chat-messages">
+      <div class="message-row character">
+        <span class="message-sender">Lil' Timmy</span>
+        <div class="message-bubble">
+          <span class="emotion-tag">Cheerfully Sinister</span>
+          <div>Greetings, wonderfully resilient meat-sack! Lil' Timmy here, presiding over the Sacred Desk in Confluence. How may my crystal memory banks and logistical matrices serve you today?</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input Bar -->
+    <div class="chat-input-wrapper">
+      <form class="input-form" onsubmit="handleFormSubmit(event)">
+        <textarea 
+          id="chat-input" 
+          class="chat-textarea" 
+          placeholder="Message Lil' Timmy..." 
+          rows="1"
+          onkeydown="handleInputKey(event)"
+          oninput="autoResize(this)"
+        ></textarea>
+        <button type="submit" class="send-btn" id="send-button">
+          <span>⚡</span>
+          <span class="send-btn-text">Send</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    let activeUser = "unidentified";
+
+    function getOrCreateSessionId() {
+      let sid = localStorage.getItem('timmy_telepathic_session_id');
+      if (!sid) {
+        sid = (typeof crypto.randomUUID === 'function') 
+          ? crypto.randomUUID() 
+          : 'sess_' + Math.random().toString(36).substring(2, 15) + '_' + Date.now();
+        localStorage.setItem('timmy_telepathic_session_id', sid);
+      }
+      return sid;
+    }
+    const sessionId = getOrCreateSessionId();
+
+    function autoResize(el) {
+      el.style.height = 'auto';
+      el.style.height = Math.min(el.scrollHeight, 120) + 'px';
+    }
+
+    function handleInputKey(e) {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendMessage();
+      }
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      sendMessage();
+    }
+
+    async function sendMessage() {
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      input.value = '';
+      input.style.height = 'auto';
+
+      const container = document.getElementById('chat-messages');
+
+      // 1. Append User Bubble
+      const userRow = document.createElement('div');
+      userRow.className = 'message-row user';
+      userRow.innerHTML = `
+        <span class="message-sender">You</span>
+        <div class="message-bubble">${escapeHtml(text)}</div>
+      `;
+      container.appendChild(userRow);
+
+      // 2. Append Typing Indicator
+      const typingRow = document.createElement('div');
+      typingRow.className = 'message-row character';
+      typingRow.id = 'typing-indicator-row';
+      typingRow.innerHTML = `
+        <span class="message-sender">Lil' Timmy</span>
+        <div class="typing-indicator">
+          <span>💀 Calculating</span>
+          <div class="typing-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      `;
+      container.appendChild(typingRow);
+      container.scrollTop = container.scrollHeight;
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 
+            'Content-Type': 'application/json',
+            'X-Session-ID': sessionId,
+          },
+          body: JSON.stringify({ 
+            message: text,
+            session_id: sessionId,
+          })
+        });
+
+        let data;
+        const contentType = res.headers.get("content-type") || "";
+        if (contentType.includes("application/json")) {
+          data = await res.json();
+        } else {
+          const rawText = await res.text();
+          data = {
+            spoken: `Arcane connection error (Status ${res.status}): The telepathic link briefly disrupted. Please try again.`,
+            emotion: "concerned",
+          };
+        }
+
+        typingRow.remove();
+
+        if (data.user) {
+          activeUser = data.user;
+        }
+
+        // 3. Append Character Bubble (No thinking block)
+        const charRow = document.createElement('div');
+        charRow.className = 'message-row character';
+
+        let citationsHtml = '';
+        if (data.recalled_memories && data.recalled_memories.length > 0) {
+          citationsHtml = `<div class="recalled-citations">` + 
+            data.recalled_memories.map(m => `<span class="citation-badge">📖 ${escapeHtml(m.title || m.source)}</span>`).join('') +
+          `</div>`;
+        }
+
+        charRow.innerHTML = `
+          <span class="message-sender">Lil' Timmy</span>
+          <div class="message-bubble">
+            <span class="emotion-tag">${escapeHtml(data.emotion || 'Enthusiastic')}</span>
+            <div>${escapeHtml(data.spoken || data.error || 'No transmission received.')}</div>
+            ${citationsHtml}
+          </div>
+        `;
+        container.appendChild(charRow);
+        container.scrollTop = container.scrollHeight;
+
+      } catch (e) {
+        if (typingRow) typingRow.remove();
+        const errorRow = document.createElement('div');
+        errorRow.className = 'message-row character';
+        errorRow.innerHTML = `
+          <span class="message-sender">Lil' Timmy</span>
+          <div class="message-bubble">
+            <span class="emotion-tag">Disrupted</span>
+            <div>Telepathic network disruption: ${escapeHtml(e.message || e)}. Please verify your connection or refresh the page.</div>
+          </div>
+        `;
+        container.appendChild(errorRow);
+        container.scrollTop = container.scrollHeight;
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+  </script>
+</body>
+</html>
